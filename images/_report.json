@@ -1,27 +1,34 @@
 {
- "time": "2026-12-22T14:49:33.314555+00:00",
- "model": "dall-e-3",
- "generated_now": 0,
- "images_total": 600,
- "failed": [
-  "avoid",
-  "admit",
-  "argue",
-  "blame",
-  "complain"
- ],
+ "time": "2026-12-22T14:51:37.454562+00:00",
+ "model": "gpt-image-2",
+ "generated_now": 5,
+ "images_total": 605,
+ "failed": [],
  "fatal_error": null,
- "available_image_models": [],
- "models_tried": [
-  "gpt-image-1-mini",
-  "gpt-image-1",
-  "dall-e-3"
+ "available_image_models": [
+  "gpt-image-2.6-sunburst",
+  "gpt-image-2.6-flare",
+  "gpt-image-2.5-sunburst-2026-09-08",
+  "gpt-image-2.5-sunburst",
+  "gpt-image-2.5-flare-2026-09-08",
+  "gpt-image-2.5-flare",
+  "gpt-image-2-2026-04-21",
+  "gpt-image-2"
  ],
- "errors": {
-  "avoid": "Error code: 400 - Unknown parameter: 'response_format'.",
-  "admit": "Error code: 400 - Unknown parameter: 'response_format'.",
-  "argue": "Error code: 400 - Unknown parameter: 'response_format'.",
-  "blame": "Error code: 400 - Unknown parameter: 'response_format'.",
-  "complain": "Error code: 400 - Unknown parameter: 'response_format'."
- }
+ "models_tried": [
+  "gpt-image-2",
+  "gpt-image-2.6-sunburst",
+  "gpt-image-2.6-flare",
+  "gpt-image-2.5-sunburst-2026-09-08",
+  "gpt-image-2.5-sunburst",
+  "gpt-image-2.5-flare-2026-09-08",
+  "gpt-image-2.5-flare",
+  "gpt-image-2-2026-04-21"
+ ],
+ "usage": {
+  "input_tokens": 403,
+  "output_tokens": 980
+ },
+ "model_errors": {},
+ "errors": {}
 }
