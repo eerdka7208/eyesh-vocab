@@ -6,7 +6,7 @@ name: Шог зураг үүсгэх (OpenAI / Gemini)
 on:
   # Үг нэмэгдэх эсвэл workflow шинэчлэгдэхэд автоматаар дутуу зургийг үүсгэнэ
   push:
-    branches: [main]
+    branches: [main, b1-plus]
     paths:
       - 'data/source/**'
       - 'scripts/generate_images.py'
@@ -63,5 +63,5 @@ jobs:
           git add images/
           if git diff --cached --quiet; then echo "Шинэ зураг алга"; exit 0; fi
           git commit -m "Шог зураг нэмэв ($(git diff --cached --name-only | wc -l) файл)"
-          git pull --rebase origin main
-          git push origin main
+          git pull --rebase origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
