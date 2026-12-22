@@ -7926,7 +7926,9 @@
       "en": "Clear data helped persuade the board to approve.",
       "mn": "Тодорхой өгөгдөл удирдах зөвлөлийг зөвшөөрүүлэхэд тусалсан."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "convince"
+    ]
   },
   {
     "id": 329,
@@ -14540,6 +14542,1210 @@
     "example": {
       "en": "We had a debate about school uniforms.",
       "mn": "Бид сургуулийн дүрэмт хувцасны талаар мэтгэлцсэн."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 601,
+    "word": "avoid",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "зайлсхийх",
+    "ipa": "/əˈvɔɪd/",
+    "pron_mn": "эвойд",
+    "keyword_mn": "аваад",
+    "mnemonic_mn": "Дорж хогоо аваад гарахаас зайлсхийж, өөрөө хогийн саванд нуугджээ.",
+    "image": {
+      "file": "images/0601-avoid.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a man hiding inside a trash can while his wife holds out a trash bag to him"
+    },
+    "example": {
+      "en": "She takes the back road to avoid traffic.",
+      "mn": "Тэр түгжрэлээс зайлсхийж арын замаар явдаг."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 602,
+    "word": "admit",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "хүлээн зөвшөөрөх",
+    "ipa": "/ədˈmɪt/",
+    "pron_mn": "эдмит",
+    "keyword_mn": "адмирал",
+    "mnemonic_mn": "Адмирал усанд сэлж чаддаггүйгээ хүлээн зөвшөөрөхөд загаснууд хүртэл инээлдэв.",
+    "image": {
+      "file": "images/0602-admit.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: an embarrassed navy admiral in a floating ring blushing while fish laugh at him"
+    },
+    "example": {
+      "en": "He finally admitted that he had made a mistake.",
+      "mn": "Тэр эцэст нь алдаа гаргаснаа хүлээн зөвшөөрөв."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 603,
+    "word": "argue",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "маргах",
+    "ipa": "/ˈɑːrɡjuː/",
+    "pron_mn": "аргюү",
+    "keyword_mn": "аргал",
+    "mnemonic_mn": "Хоёр өвөө хэний аргал том бэ гэж маргасаар байтал үхэр ирээд хоёуланг нь гишгэчихэв.",
+    "image": {
+      "file": "images/0603-argue.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: two angry grandpas comparing piles of dried dung while a cow steps on both piles"
+    },
+    "example": {
+      "en": "My brothers always argue about the remote control.",
+      "mn": "Миний дүү нар телевизийн удирдлагаас болж байнга маргадаг."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 604,
+    "word": "blame",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "буруутгах",
+    "ipa": "/bleɪm/",
+    "pron_mn": "блэйм",
+    "keyword_mn": "блендер",
+    "mnemonic_mn": "Бялуу алга болоход хүү блендерийг буруутгасан ч уруул дээрх цөцгий нь үнэнийг хэлчихэв.",
+    "image": {
+      "file": "images/0604-blame.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a boy with cream on his lips pointing at a surprised blender beside an empty cake plate"
+    },
+    "example": {
+      "en": "Don't blame me for your mistake.",
+      "mn": "Өөрийнхөө алдаанд намайг бүү буруутга."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 605,
+    "word": "complain",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "гомдоллох",
+    "ipa": "/kəmˈpleɪn/",
+    "pron_mn": "кэмплэйн",
+    "keyword_mn": "компот",
+    "mnemonic_mn": "Компот хэтэрхий чихэрлэг байна гэж гомдоллосон зочин гурав дахь аягаа дүүргүүлэв.",
+    "image": {
+      "file": "images/0605-complain.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a grumpy diner complaining to a waiter while holding out his glass for more fruit drink"
+    },
+    "example": {
+      "en": "The neighbors complained about the loud music.",
+      "mn": "Хөршүүд чанга хөгжмийн талаар гомдоллов."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 606,
+    "word": "convince",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "үнэмшүүлэх, итгүүлэх",
+    "ipa": "/kənˈvɪns/",
+    "pron_mn": "кэнвинс",
+    "keyword_mn": "конверт",
+    "mnemonic_mn": "Хүү хоосон конвертыг \"үл үзэгдэх мөнгөтэй\" гэж дүүдээ үнэмшүүлээд чихрээр нь сольж авав.",
+    "image": {
+      "file": "images/0606-convince.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a sly boy trading an empty envelope for his amazed little sister's candy"
+    },
+    "example": {
+      "en": "I convinced my parents to buy a dog.",
+      "mn": "Би нохой авах хэрэгтэй гэж аав ээжийгээ үнэмшүүлсэн."
+    },
+    "avoid_with": [
+      "persuade"
+    ]
+  },
+  {
+    "id": 607,
+    "word": "damage",
+    "pos": [
+      "verb",
+      "noun"
+    ],
+    "pos_mn": [
+      "үйл үг",
+      "нэр үг"
+    ],
+    "meaning_mn": "гэмтээх; гэмтэл",
+    "ipa": "/ˈdæmɪdʒ/",
+    "pron_mn": "дэмиж",
+    "keyword_mn": "дэмий",
+    "mnemonic_mn": "Аав зурагтыг дэмий оролдож байгаад гэмтээчихээд \"Угаасаа ийм байсан\" гэв.",
+    "image": {
+      "file": "images/0607-damage.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a dad with a screwdriver beside a smoking broken television shrugging innocently"
+    },
+    "example": {
+      "en": "The strong wind damaged several roofs.",
+      "mn": "Хүчтэй салхи хэд хэдэн дээврийг гэмтээв."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 608,
+    "word": "deliver",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "хүргэх, хүргэж өгөх",
+    "ipa": "/dɪˈlɪvər/",
+    "pron_mn": "дилийвэр",
+    "keyword_mn": "лифт",
+    "mnemonic_mn": "Лифт эвдэрсэн тул хүргэгч пиццаг хорин давхарт хүргэтэл хайрцаг нь хоосон болчихсон байв.",
+    "image": {
+      "file": "images/0608-deliver.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: an exhausted full-bellied courier at the top of many stairs handing over an empty pizza box"
+    },
+    "example": {
+      "en": "They will deliver the package tomorrow morning.",
+      "mn": "Тэд илгээмжийг маргааш өглөө хүргэж өгнө."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 609,
+    "word": "disappear",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "алга болох",
+    "ipa": "/ˌdɪsəˈpɪr/",
+    "pron_mn": "дисэпиэр",
+    "keyword_mn": "диспетчер",
+    "mnemonic_mn": "Диспетчер утсаар ярих зуур ширээн дээрх хуушуур нь алга болж, муур уруулаа долоож суув.",
+    "image": {
+      "file": "images/0609-disappear.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a dispatcher on the phone staring at an empty plate while a cat licks its lips"
+    },
+    "example": {
+      "en": "The sun disappeared behind the clouds.",
+      "mn": "Нар үүлний цаана алга болов."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 610,
+    "word": "escape",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "зугтах, мултрах",
+    "ipa": "/ɪˈskeɪp/",
+    "pron_mn": "искэйп",
+    "keyword_mn": "скейт",
+    "mnemonic_mn": "Хулгана скейтээр гулсаж зугтахад муур таксинд суугаад араас нь хөөв.",
+    "image": {
+      "file": "images/0610-escape.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a mouse on a skateboard speeding away while a cat chases it in a taxi"
+    },
+    "example": {
+      "en": "The bird escaped from its cage last night.",
+      "mn": "Өчигдөр шөнө шувуу торноосоо зугтжээ."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 611,
+    "word": "forgive",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "уучлах, өршөөх",
+    "ipa": "/fərˈɡɪv/",
+    "pron_mn": "фэргив",
+    "keyword_mn": "форм",
+    "mnemonic_mn": "Эгч шинэ формыг нь будсан дүүгээ уучилтал дүү нь баярлаад цүнхийг нь ч будаж өгөв.",
+    "image": {
+      "file": "images/0611-forgive.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a girl in a paint-covered school uniform sighing as her happy little brother paints her bag"
+    },
+    "example": {
+      "en": "Please forgive me for being so late.",
+      "mn": "Ийм их хоцорсныг минь уучлаарай."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 612,
+    "word": "gather",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "цугларах; цуглуулах",
+    "ipa": "/ˈɡæðər/",
+    "pron_mn": "гэдэр",
+    "keyword_mn": "гэдэс",
+    "mnemonic_mn": "Гэдэс нь хоржигносон найман найз цугларахад хөршүүд тэнгэр дуугарлаа гэж шүхрээ дэлгэв.",
+    "image": {
+      "file": "images/0612-gather.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: eight friends with loudly rumbling bellies gathered together while neighbors open umbrellas"
+    },
+    "example": {
+      "en": "The whole family gathered around the table.",
+      "mn": "Гэр бүлээрээ ширээ тойрон цугларав."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 613,
+    "word": "ignore",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "үл тоох, тоохгүй байх",
+    "ipa": "/ɪɡˈnɔːr/",
+    "pron_mn": "игнор",
+    "keyword_mn": "норох",
+    "mnemonic_mn": "Бороог үл тоосон хүү нэвт норох хүртлээ алхаад \"Би усан спортоор хичээллэж байна\" гэв.",
+    "image": {
+      "file": "images/0613-ignore.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a soaking wet boy strolling proudly in heavy rain wearing swimming goggles"
+    },
+    "example": {
+      "en": "He ignored my advice and got lost.",
+      "mn": "Тэр миний зөвлөгөөг үл тоогоод төөрчихсөн."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 614,
+    "word": "protect",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "хамгаалах",
+    "ipa": "/prəˈtekt/",
+    "pron_mn": "прэтэкт",
+    "keyword_mn": "протез",
+    "mnemonic_mn": "Өвөө шүдний протезоо ач нараасаа хамгаалах гэж малгайндаа нуугаад толгойгоо хазуулчихав.",
+    "image": {
+      "file": "images/0614-protect.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a shocked grandpa with false teeth biting his head from inside his hat"
+    },
+    "example": {
+      "en": "Sunscreen protects your skin from the sun.",
+      "mn": "Нарны тос арьсыг чинь нарнаас хамгаалдаг."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 615,
+    "word": "reduce",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "багасгах, бууруулах",
+    "ipa": "/rɪˈduːs/",
+    "pron_mn": "ридүүс",
+    "keyword_mn": "дүүргэх",
+    "mnemonic_mn": "Аав идэх хоолоо багасгах гэж жижиг таваг авчихаад, түүнийгээ дүүргэх гэж арван удаа гал тогоо руу явав.",
+    "image": {
+      "file": "images/0615-reduce.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a chubby dad with a tiny plate piled high with food going back for more"
+    },
+    "example": {
+      "en": "We should reduce the amount of plastic we use.",
+      "mn": "Бид хэрэглэдэг хуванцрынхаа хэмжээг багасгах хэрэгтэй."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 616,
+    "word": "refuse",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "татгалзах",
+    "ipa": "/rɪˈfjuːz/",
+    "pron_mn": "рифьюз",
+    "keyword_mn": "рифм",
+    "mnemonic_mn": "Яруу найрагч рифмгүй үг хэлэхээс татгалзаж, эмчид өвчнөө хүртэл шүлгээр тайлбарлав.",
+    "image": {
+      "file": "images/0616-refuse.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a dramatic poet with a scarf reciting to a confused doctor and refusing to stop"
+    },
+    "example": {
+      "en": "She refused to answer my question.",
+      "mn": "Тэр миний асуултад хариулахаас татгалзсан."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 617,
+    "word": "regret",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "харамсах",
+    "ipa": "/rɪˈɡret/",
+    "pron_mn": "ригрэт",
+    "keyword_mn": "гриль",
+    "mnemonic_mn": "Гутлаа гриль дээр хатаах гэж шатаачихсан аав харамсаж, дээр нь соус асгаад үзэв.",
+    "image": {
+      "file": "images/0617-regret.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a sad dad pouring sauce over burnt smoking boots on a barbecue grill"
+    },
+    "example": {
+      "en": "I regret not studying harder for the exam.",
+      "mn": "Би шалгалтдаа илүү сайн бэлдээгүйдээ харамсаж байна."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 618,
+    "word": "remind",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "сануулах",
+    "ipa": "/rɪˈmaɪnd/",
+    "pron_mn": "римайнд",
+    "keyword_mn": "майхан",
+    "mnemonic_mn": "Ээж майхнаа аваарай гэж арван удаа сануулсан ч аав ууланд ганцхан гадас барьж очив.",
+    "image": {
+      "file": "images/0618-remind.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a dad on a mountain proudly holding one tent peg while his wife covers her face"
+    },
+    "example": {
+      "en": "Remind me to call my grandmother tonight.",
+      "mn": "Өнөө орой эмээ рүүгээ залгахыг надад сануулаарай."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 619,
+    "word": "repair",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "засах, засварлах",
+    "ipa": "/rɪˈper/",
+    "pron_mn": "рипэр",
+    "keyword_mn": "рэпер",
+    "mnemonic_mn": "Рэпер эвдэрсэн микрофоноо засварлаж дуустал үзэгчид нь аль хэдийн унтчихсан байв.",
+    "image": {
+      "file": "images/0619-repair.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a rapper fixing a microphone with tools on stage while the whole audience sleeps"
+    },
+    "example": {
+      "en": "My uncle repairs old cars.",
+      "mn": "Миний авга ах хуучин машин засдаг."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 620,
+    "word": "rescue",
+    "pos": [
+      "verb"
+    ],
+    "pos_mn": [
+      "үйл үг"
+    ],
+    "meaning_mn": "аврах",
+    "ipa": "/ˈreskjuː/",
+    "pron_mn": "рэскюү",
+    "keyword_mn": "ресторан",
+    "mnemonic_mn": "Шатаж буй ресторанаас гал сөнөөгч хамгийн түрүүнд нэг таваг бууз аврав.",
+    "image": {
+      "file": "images/0620-rescue.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a heroic firefighter carrying a steaming plate of dumplings out of a smoky restaurant"
+    },
+    "example": {
+      "en": "The firefighters rescued a cat from the tree.",
+      "mn": "Гал сөнөөгчид модноос муурыг аварсан."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 621,
+    "word": "audience",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "үзэгчид, сонсогчид",
+    "ipa": "/ˈɔːdiəns/",
+    "pron_mn": "оодиэнс",
+    "keyword_mn": "аудио",
+    "mnemonic_mn": "Аудио нь тасарсан ч үзэгчид дуучны амыг хараад бүх дууг нь өмнөөс нь дуулж өгөв.",
+    "image": {
+      "file": "images/0621-audience.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a singer with an unplugged microphone while the audience sings loudly for him"
+    },
+    "example": {
+      "en": "The audience clapped for ten minutes.",
+      "mn": "Үзэгчид арван минут алга ташив."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 622,
+    "word": "courage",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "зориг, эр зориг",
+    "ipa": "/ˈkɜːrɪdʒ/",
+    "pron_mn": "көриж",
+    "keyword_mn": "курс",
+    "mnemonic_mn": "Зориг олгох курст бүртгүүлсэн хүү хаалгыг нь тогших зориг гаргаж чадалгүй гурван өдөр зогсов.",
+    "image": {
+      "file": "images/0622-courage.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a nervous boy with cobwebs on him standing frozen in front of a classroom door"
+    },
+    "example": {
+      "en": "It takes courage to tell the truth.",
+      "mn": "Үнэнийг хэлэхэд зориг хэрэгтэй."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 623,
+    "word": "flood",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "үер",
+    "ipa": "/flʌd/",
+    "pron_mn": "флад",
+    "keyword_mn": "флот",
+    "mnemonic_mn": "Үер болоход айл бүр тэвшиндээ суугаад тосгоны анхны флот үүсэв.",
+    "image": {
+      "file": "images/0623-flood.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: villagers rowing in wooden troughs and bathtubs through a flooded village like a navy"
+    },
+    "example": {
+      "en": "The flood destroyed many homes near the river.",
+      "mn": "Үер голын ойролцоох олон гэрийг сүйтгэв."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 624,
+    "word": "ghost",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "сүнс",
+    "ipa": "/ɡoʊst/",
+    "pron_mn": "гоуст",
+    "keyword_mn": "гоё",
+    "mnemonic_mn": "Сүнс гоё харагдаж байгаа эсэхээ шалгах гэж толинд хартал юу ч алга, \"Өнөөдөр төгс байна\" гэв.",
+    "image": {
+      "file": "images/0624-ghost.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a cheerful ghost with a bow tie posing in front of an empty mirror"
+    },
+    "example": {
+      "en": "The children believe a ghost lives in that house.",
+      "mn": "Хүүхдүүд тэр байшинд сүнс байдаг гэж итгэдэг."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 625,
+    "word": "journey",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "аялал, урт зам",
+    "ipa": "/ˈdʒɜːrni/",
+    "pron_mn": "жөрни",
+    "keyword_mn": "жороо",
+    "mnemonic_mn": "Жороо морьтой эхэлсэн урт аялал эзэн нь залхуурсан морио үүрснээр дуусав.",
+    "image": {
+      "file": "images/0625-journey.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a tired herder carrying a relaxed smiling horse on his back along a long road"
+    },
+    "example": {
+      "en": "The journey to the Gobi took two days.",
+      "mn": "Говь хүрэх аялал хоёр өдөр үргэлжилсэн."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 626,
+    "word": "luck",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "аз",
+    "ipa": "/lʌk/",
+    "pron_mn": "лак",
+    "keyword_mn": "лак",
+    "mnemonic_mn": "Аз дуудах гэж хумсандаа ногоон лак түрхсэн эмээ сугалаанаас дахиад нэг лак хожив.",
+    "image": {
+      "file": "images/0626-luck.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a grandma with green nails looking disappointed at her lottery prize, a nail polish bottle"
+    },
+    "example": {
+      "en": "Good luck with your exam tomorrow!",
+      "mn": "Маргаашийн шалгалтад чинь амжилт, аз хүсье!"
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 627,
+    "word": "noise",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "чимээ, шуугиан",
+    "ipa": "/nɔɪz/",
+    "pron_mn": "нойз",
+    "keyword_mn": "нойр",
+    "mnemonic_mn": "Хөршийн шуугианаас болж нойр нь хулжсан өвөө бөмбөр аваад хамтлагт нь элсчихэв.",
+    "image": {
+      "file": "images/0627-noise.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a sleepy grandpa in pajamas happily drumming with his noisy rock band neighbors"
+    },
+    "example": {
+      "en": "I heard a strange noise in the kitchen.",
+      "mn": "Би гал тогооноос хачин чимээ сонссон."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 628,
+    "word": "permission",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "зөвшөөрөл",
+    "ipa": "/pərˈmɪʃn/",
+    "pron_mn": "пэрмишн",
+    "keyword_mn": "мишээх",
+    "mnemonic_mn": "Дүү зөвшөөрөл гуйхын оронд мишээхэд ээж мартаад хоёр зайрмаг өгчихөв.",
+    "image": {
+      "file": "images/0628-permission.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a tiny boy with a huge charming smile receiving two ice creams from his melted-hearted mom"
+    },
+    "example": {
+      "en": "You need permission to leave the classroom.",
+      "mn": "Ангиас гарахын тулд зөвшөөрөл авах хэрэгтэй."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 629,
+    "word": "secret",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "нууц",
+    "ipa": "/ˈsiːkrət/",
+    "pron_mn": "сийкрэт",
+    "keyword_mn": "секунд",
+    "mnemonic_mn": "Тоть нууц хадгална гэж амлаад, нэг секундын дараа бүх хороололд зарлав.",
+    "image": {
+      "file": "images/0629-secret.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a parrot with a megaphone shouting from a window while its owner panics"
+    },
+    "example": {
+      "en": "Can you keep a secret?",
+      "mn": "Чи нууц хадгалж чадах уу?"
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 630,
+    "word": "shelter",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "хоргодох байр",
+    "ipa": "/ˈʃeltər/",
+    "pron_mn": "шэлтэр",
+    "keyword_mn": "шалтаг",
+    "mnemonic_mn": "Нохой бороог шалтаг болгож муурын хоргодох байранд ороод \"Мяу\" гэж хэлж сурав.",
+    "image": {
+      "file": "images/0630-shelter.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a big wet dog pretending to be a cat among suspicious cats in a small shelter"
+    },
+    "example": {
+      "en": "We found shelter from the rain under a bridge.",
+      "mn": "Бид гүүрэн доор борооноос хоргодох байр олсон."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 631,
+    "word": "solution",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "шийдэл, гарц",
+    "ipa": "/səˈluːʃn/",
+    "pron_mn": "сэлүүшн",
+    "keyword_mn": "салют",
+    "mnemonic_mn": "Бүгд шийдэл олох гэж толгойгоо гашилгаж байтал дүү нь залгуурыг нь залгахад баярын салют буудав.",
+    "image": {
+      "file": "images/0631-solution.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a toddler plugging in a cord while exhausted adults celebrate with fireworks"
+    },
+    "example": {
+      "en": "We must find a solution to this problem.",
+      "mn": "Бид энэ асуудлын шийдлийг олох ёстой."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 632,
+    "word": "success",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "амжилт",
+    "ipa": "/səkˈses/",
+    "pron_mn": "сэгсэс",
+    "keyword_mn": "сэгсгэр",
+    "mnemonic_mn": "Амжилтын нууц нь эрт бослого гэж ярих эрхэм ярилцлагад сэгсгэр үстэй, нэг оймстой ирэв.",
+    "image": {
+      "file": "images/0632-success.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a messy-haired man wearing one sock giving a confident speech on a stage"
+    },
+    "example": {
+      "en": "Hard work is the key to success.",
+      "mn": "Шаргуу хөдөлмөр бол амжилтын түлхүүр."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 633,
+    "word": "thief",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "хулгайч",
+    "ipa": "/θiːf/",
+    "pron_mn": "тийф",
+    "keyword_mn": "тив",
+    "mnemonic_mn": "Таван тивд алдартай хулгайч цонхоор орсон чинь өөрийнх нь гэр байж таарав.",
+    "image": {
+      "file": "images/0633-thief.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a masked thief climbing through a window and shocked to see his own family photo"
+    },
+    "example": {
+      "en": "The thief ran away with my bag.",
+      "mn": "Хулгайч миний цүнхийг аваад зугтсан."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 634,
+    "word": "victory",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "ялалт",
+    "ipa": "/ˈvɪktəri/",
+    "pron_mn": "виктэри",
+    "keyword_mn": "викторин",
+    "mnemonic_mn": "Викторинд \"Таны нэр хэн бэ?\" гэсэн ганц асуултад зөв хариулсан баг ялалтаа гурван өдөр тэмдэглэв.",
+    "image": {
+      "file": "images/0634-victory.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: an overexcited quiz team lifting a giant trophy under confetti for an easy win"
+    },
+    "example": {
+      "en": "The fans celebrated the team's victory all night.",
+      "mn": "Фенүүд багийнхаа ялалтыг шөнөжин тэмдэглэв."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 635,
+    "word": "volunteer",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "сайн дурын ажилтан",
+    "ipa": "/ˌvɑːlənˈtɪr/",
+    "pron_mn": "волэнтийр",
+    "keyword_mn": "волейбол",
+    "mnemonic_mn": "Волейболын талбай цэвэрлэх сайн дурын ажилтан хэрэгтэй гэхэд бүгд ухарч, унтаж байсан хүү ганцаараа урд нь үлдэв.",
+    "image": {
+      "file": "images/0635-volunteer.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a sleepy boy left alone at the front holding a broom while his team steps back"
+    },
+    "example": {
+      "en": "Volunteers cleaned the river last weekend.",
+      "mn": "Өнгөрсөн амралтын өдөр сайн дурын ажилтнууд голоо цэвэрлэв."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 636,
+    "word": "witness",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "гэрч",
+    "ipa": "/ˈwɪtnəs/",
+    "pron_mn": "витнэс",
+    "keyword_mn": "витамин",
+    "mnemonic_mn": "Витамин алга болсон хэргийн ганц гэрч болох тоть \"Өвөө идсэн!\" гэж давтсаар байв.",
+    "image": {
+      "file": "images/0636-witness.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a parrot on a witness stand pointing its wing at a guilty grandpa holding a pill bottle"
+    },
+    "example": {
+      "en": "The police talked to a witness of the accident.",
+      "mn": "Цагдаа ослын гэрчтэй ярилцсан."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 637,
+    "word": "mood",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "сэтгэл санаа, ааш",
+    "ipa": "/muːd/",
+    "pron_mn": "мүүд",
+    "keyword_mn": "муудах",
+    "mnemonic_mn": "Тэмээнийхээ сэтгэл санаа муудахад эзэн нь бүжиглэж өгтөл тэмээ инээгээд бичлэг хийв.",
+    "image": {
+      "file": "images/0637-mood.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a herder dancing wildly while an amused camel films him with a phone"
+    },
+    "example": {
+      "en": "She is in a good mood today.",
+      "mn": "Өнөөдөр түүний сэтгэл санаа сайхан байна."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 638,
+    "word": "joke",
+    "pos": [
+      "noun"
+    ],
+    "pos_mn": [
+      "нэр үг"
+    ],
+    "meaning_mn": "онигоо, хошигнол",
+    "ipa": "/dʒoʊk/",
+    "pron_mn": "жоук",
+    "keyword_mn": "жоом",
+    "mnemonic_mn": "Жоом тайзан дээр гараад онигоо ярихад бүгд инээхийн оронд сандал дээрээ гарчихав.",
+    "image": {
+      "file": "images/0638-joke.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a cockroach comedian with a microphone while the audience stands screaming on chairs"
+    },
+    "example": {
+      "en": "Everyone laughed at his joke except me.",
+      "mn": "Түүний онигоонд надаас бусад нь бүгд инээв."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 639,
+    "word": "anxious",
+    "pos": [
+      "adjective"
+    ],
+    "pos_mn": [
+      "тэмдэг нэр"
+    ],
+    "meaning_mn": "түгшсэн, санаа зовсон",
+    "ipa": "/ˈæŋkʃəs/",
+    "pron_mn": "энкшэс",
+    "keyword_mn": "анкет",
+    "mnemonic_mn": "Ажлын анкет бөглөхдөө түгшсэн залуу \"Нэр\" гэсэн хэсэгт \"Мэдэхгүй\" гэж бичив.",
+    "image": {
+      "file": "images/0639-anxious.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a sweating trembling young man biting a pencil over a job form"
+    },
+    "example": {
+      "en": "He felt anxious before the job interview.",
+      "mn": "Тэр ажлын ярилцлагын өмнө түгшиж байв."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 640,
+    "word": "brave",
+    "pos": [
+      "adjective"
+    ],
+    "pos_mn": [
+      "тэмдэг нэр"
+    ],
+    "meaning_mn": "зоригтой",
+    "ipa": "/breɪv/",
+    "pron_mn": "брэйв",
+    "keyword_mn": "браво",
+    "mnemonic_mn": "Аалз барьсан зоригтой аавд бүгд \"Браво!\" гэтэл аалз хөдлөөд аав хамгийн түрүүнд зугтав.",
+    "image": {
+      "file": "images/0640-brave.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a dad fleeing in terror from a tiny spider while his family still applauds"
+    },
+    "example": {
+      "en": "The brave girl saved her little brother.",
+      "mn": "Зоригтой охин бяцхан дүүгээ аварсан."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 641,
+    "word": "curious",
+    "pos": [
+      "adjective"
+    ],
+    "pos_mn": [
+      "тэмдэг нэр"
+    ],
+    "meaning_mn": "сониуч",
+    "ipa": "/ˈkjʊriəs/",
+    "pron_mn": "кюүриэс",
+    "keyword_mn": "курьер",
+    "mnemonic_mn": "Сониуч курьер хайрцаг руу шагайтал дотроос нь муур бас түүн рүү шагайж байв.",
+    "image": {
+      "file": "images/0641-curious.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a courier peeking into a box and meeting the eyes of a cat peeking out"
+    },
+    "example": {
+      "en": "Curious children ask a lot of questions.",
+      "mn": "Сониуч хүүхдүүд олон асуулт асуудаг."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 642,
+    "word": "familiar",
+    "pos": [
+      "adjective"
+    ],
+    "pos_mn": [
+      "тэмдэг нэр"
+    ],
+    "meaning_mn": "танил, мэддэг",
+    "ipa": "/fəˈmɪliər/",
+    "pron_mn": "фэмилиэр",
+    "keyword_mn": "фамиль",
+    "mnemonic_mn": "Өөртэй нь ижил фамильтай, танил царайтай хүнтэй таарсан өвөө толинд харж байснаа сүүлд нь ойлгов.",
+    "image": {
+      "file": "images/0642-familiar.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a forgetful grandpa politely shaking hands with his own reflection in a mirror"
+    },
+    "example": {
+      "en": "Her face looks familiar, but I forgot her name.",
+      "mn": "Царай нь танил байна, харин нэрийг нь мартчихаж."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 643,
+    "word": "jealous",
+    "pos": [
+      "adjective"
+    ],
+    "pos_mn": [
+      "тэмдэг нэр"
+    ],
+    "meaning_mn": "атаархсан; хардсан",
+    "ipa": "/ˈdʒeləs/",
+    "pron_mn": "жэлэс",
+    "keyword_mn": "желе",
+    "mnemonic_mn": "Ахынхаа том желед атаархсан дүү \"Наадах чинь хөдөлж байна, амьд юм байна!\" гэж айлгаад өөрөө идчихэв.",
+    "image": {
+      "file": "images/0643-jealous.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a sly little brother scaring his older brother away from a big wobbly jelly"
+    },
+    "example": {
+      "en": "He was jealous of his friend's new bike.",
+      "mn": "Тэр найзынхаа шинэ дугуйнд атаархав."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 644,
+    "word": "lazy",
+    "pos": [
+      "adjective"
+    ],
+    "pos_mn": [
+      "тэмдэг нэр"
+    ],
+    "meaning_mn": "залхуу",
+    "ipa": "/ˈleɪzi/",
+    "pron_mn": "лэйзи",
+    "keyword_mn": "лазер",
+    "mnemonic_mn": "Залхуу хүү гэрлээ унтраах гэж босохын оронд лазераар муураа унтраалга руу үсэргэв.",
+    "image": {
+      "file": "images/0644-lazy.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a boy lying in bed using a laser pointer to make his cat jump at a light switch"
+    },
+    "example": {
+      "en": "My lazy cat sleeps all day long.",
+      "mn": "Миний залхуу муур өдөржин унтдаг."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 645,
+    "word": "nervous",
+    "pos": [
+      "adjective"
+    ],
+    "pos_mn": [
+      "тэмдэг нэр"
+    ],
+    "meaning_mn": "сандарсан",
+    "ipa": "/ˈnɜːrvəs/",
+    "pron_mn": "нөрвэс",
+    "keyword_mn": "нерв",
+    "mnemonic_mn": "Сандарсан хүргэн нервээ тайвшруулах гэж цай уусаар, бэртээ бөгжний оронд халбага өгчихөв.",
+    "image": {
+      "file": "images/0645-nervous.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a trembling groom offering a teaspoon instead of a ring to his puzzled bride"
+    },
+    "example": {
+      "en": "I always get nervous before a big test.",
+      "mn": "Би том шалгалтын өмнө үргэлж сандардаг."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 646,
+    "word": "rude",
+    "pos": [
+      "adjective"
+    ],
+    "pos_mn": [
+      "тэмдэг нэр"
+    ],
+    "meaning_mn": "бүдүүлэг",
+    "ipa": "/ruːd/",
+    "pron_mn": "рүүд",
+    "keyword_mn": "рулет",
+    "mnemonic_mn": "Бүдүүлэг зочин рулет бүрийг нэг нэг хазаад \"Амтгүй юм\" гэж буцааж тавив.",
+    "image": {
+      "file": "images/0646-rude.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a rude guest putting half-bitten cake rolls back on the plate while the host gasps"
+    },
+    "example": {
+      "en": "It is rude to talk with your mouth full.",
+      "mn": "Амандаа хоолтой ярих нь бүдүүлэг."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 647,
+    "word": "safe",
+    "pos": [
+      "adjective"
+    ],
+    "pos_mn": [
+      "тэмдэг нэр"
+    ],
+    "meaning_mn": "аюулгүй",
+    "ipa": "/seɪf/",
+    "pron_mn": "сэйф",
+    "keyword_mn": "сейф",
+    "mnemonic_mn": "Өвөө хуушуураа хамгийн аюулгүй газар буюу сейфэнд нуугаад, кодыг нь зөвхөн нохойдоо хэлжээ.",
+    "image": {
+      "file": "images/0647-safe.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a dog opening a safe full of fried meat pies while grandpa sleeps in a chair"
+    },
+    "example": {
+      "en": "This beach is safe for small children.",
+      "mn": "Энэ далайн эрэг бага насны хүүхдэд аюулгүй."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 648,
+    "word": "serious",
+    "pos": [
+      "adjective"
+    ],
+    "pos_mn": [
+      "тэмдэг нэр"
+    ],
+    "meaning_mn": "ноцтой; нухацтай",
+    "ipa": "/ˈsɪriəs/",
+    "pron_mn": "сириэс",
+    "keyword_mn": "сироп",
+    "mnemonic_mn": "Нухацтай царайтай захирал сироп асгарсан сандал дээр суугаад, хурлаа сандалтайгаа босож дуусгав.",
+    "image": {
+      "file": "images/0648-serious.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a stern director standing at a meeting with a sticky chair stuck to his trousers"
+    },
+    "example": {
+      "en": "Air pollution is a serious problem in winter.",
+      "mn": "Өвөл агаарын бохирдол ноцтой асуудал болдог."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 649,
+    "word": "finally",
+    "pos": [
+      "adverb"
+    ],
+    "pos_mn": [
+      "дайвар үг"
+    ],
+    "meaning_mn": "эцэст нь, сүүлийн эцэст",
+    "ipa": "/ˈfaɪnəli/",
+    "pron_mn": "файнэли",
+    "keyword_mn": "финал",
+    "mnemonic_mn": "Гурван цаг хоцорсон өвөө эцэст нь иртэл финал дуусаад, ганц цэвэрлэгч түүнд алга ташив.",
+    "image": {
+      "file": "images/0649-finally.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a panting grandpa arriving at an empty stadium where one cleaner claps for him"
+    },
+    "example": {
+      "en": "We finally found our lost keys under the sofa.",
+      "mn": "Бид гээсэн түлхүүрээ эцэст нь буйдан доороос олсон."
+    },
+    "avoid_with": []
+  },
+  {
+    "id": 650,
+    "word": "immediately",
+    "pos": [
+      "adverb"
+    ],
+    "pos_mn": [
+      "дайвар үг"
+    ],
+    "meaning_mn": "тэр даруй, шууд",
+    "ipa": "/ɪˈmiːdiətli/",
+    "pron_mn": "имийдиэтли",
+    "keyword_mn": "медаль",
+    "mnemonic_mn": "Медаль нь шоколад гэдгийг мэдсэн тамирчин тэр даруй тайзан дээр идчихэв.",
+    "image": {
+      "file": "images/0650-immediately.webp",
+      "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a champion on a podium biting a melting chocolate medal while officials stare"
+    },
+    "example": {
+      "en": "Call me immediately if you need help.",
+      "mn": "Тусламж хэрэгтэй бол над руу тэр даруй залгаарай."
     },
     "avoid_with": []
   }
