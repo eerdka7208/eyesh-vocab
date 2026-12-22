@@ -85,7 +85,7 @@ export const COMMON_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.'
   ['Өдөр тутмын үйл үг', 'begin', 'эхлэх', '/bɪˈɡɪn/', 'v.', 'The lesson begins at nine.', 'Хичээл есөн цагт эхэлнэ.'],
   ['Өдөр тутмын үйл үг', 'finish', 'дуусгах', '/ˈfɪnɪʃ/', 'v.', 'Finish your homework first.', 'Эхлээд гэрийн даалгавраа дуусга.'],
   ['Өдөр тутмын үйл үг', 'win', 'ялах', '/wɪn/', 'v.', 'Our team will win.', 'Манай баг ялна.'],
-  ['Өдөр тутмын үйл үг', 'lose', 'алдах; ялагдах', '/luːz/', 'v.', 'Don\'t lose your keys.', 'Түлхүүрээ бүү алдаарай.'],
+  ['Өдөр тутмын үйл үг', 'lose', 'гээх, алдах; ялагдах', '/luːz/', 'v.', 'Don\'t lose your keys.', 'Түлхүүрээ бүү гээгээрэй.'],
   // Түгээмэл тэмдэг нэр
   ['Түгээмэл тэмдэг нэр', 'big', 'том', '/bɪɡ/', 'adj.', 'They have a big house.', 'Тэд том байшинтай.'],
   ['Түгээмэл тэмдэг нэр', 'small', 'жижиг', '/smɔːl/', 'adj.', 'I have a small dog.', 'Би жижиг нохойтой.'],
@@ -111,7 +111,7 @@ export const COMMON_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.'
   ['Түгээмэл тэмдэг нэр', 'full', 'дүүрэн', '/fʊl/', 'adj.', 'The bus is full.', 'Автобус дүүрэн байна.'],
   ['Түгээмэл тэмдэг нэр', 'empty', 'хоосон', '/ˈɛmpti/', 'adj.', 'The box is empty.', 'Хайрцаг хоосон байна.'],
   ['Түгээмэл тэмдэг нэр', 'strong', 'хүчтэй', '/strɔːŋ/', 'adj.', 'He is very strong.', 'Тэр маш хүчтэй.'],
-  ['Түгээмэл тэмдэг нэр', 'weak', 'сул дорой', '/wiːk/', 'adj.', 'I feel weak today.', 'Өнөөдөр би сул дорой санагдаж байна.'],
+  ['Түгээмэл тэмдэг нэр', 'weak', 'сул, сул дорой', '/wiːk/', 'adj.', 'I feel weak today.', 'Өнөөдөр би сул дорой санагдаж байна.'],
 ];
 
 export const COMMON_MNEMONICS: Record<string, MnemonicEntry> = {

@@ -5,7 +5,7 @@ import type { MnemonicEntry } from './vocabMnemonics';
 
 export const WORK_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.' | 'adv.' | 'phr.', string, string][] = [
   // Оффис & Уулзалт
-  ['Оффис & Уулзалт', 'agenda', 'хэлэлцэх асуудлын дараалал', '/əˈdʒen.də/', 'n.', 'Let us review the meeting agenda before we start.', 'Эхлэхээсээ өмнө хурлын хэлэлцэх асуудлыг харъя.'],
+  ['Оффис & Уулзалт', 'agenda', 'хурлын хөтөлбөр, хэлэлцэх асуудал', '/əˈdʒen.də/', 'n.', 'Let us review the meeting agenda before we start.', 'Эхлэхээсээ өмнө хурлын хэлэлцэх асуудлыг харъя.'],
   ['Оффис & Уулзалт', 'deadline', 'эцсийн хугацаа', '/ˈded.laɪn/', 'n.', 'We submitted the report two days before the deadline.', 'Бид тайлангаа эцсийн хугацаанаас хоёр хоногийн өмнө өгсөн.'],
   ['Оффис & Уулзалт', 'colleague', 'хамтран ажиллагч', '/ˈkɒl.iːɡ/', 'n.', 'My colleague shared a helpful spreadsheet template.', 'Миний хамтран ажиллагч хэрэгтэй хүснэгтийн загвар хуваалцсан.'],
   ['Оффис & Уулзалт', 'schedule', 'цагийн хуваарь', '/ˈʃed.juːl/', 'n.', 'Everything on today\'s schedule is running on time.', 'Өнөөдрийн хуваарь бүгд цагтаа явагдаж байна.'],
@@ -14,7 +14,7 @@ export const WORK_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.' |
   ['Оффис & Уулзалт', 'assign', 'даалгах, оноох', '/əˈsaɪn/', 'v.', 'The manager will assign clear roles to each member.', 'Менежер гишүүн бүрт тодорхой үүрэг онооно.'],
   ['Оффис & Уулзалт', 'workload', 'ажлын ачаалал', '/ˈwɜːk.ləʊd/', 'n.', 'Automation helped reduce the team\'s weekly workload.', 'Автоматжуулалт багийн долоо хоногийн ачааллыг бууруулсан.'],
   ['Оффис & Уулзалт', 'minute', 'минут; (minutes) хурлын тэмдэглэл', '/ˈmɪn.ɪt/', 'n.', 'Who is taking the meeting minutes today?', 'Өнөөдрийн хурлын тэмдэглэлийг хэн хөтлөх вэ?'],
-  ['Оффис & Уулзалт', 'priority', 'нэн тэргүүний ач холбогдол', '/praɪˈɒr.ə.ti/', 'n.', 'Customer safety remains our highest priority.', 'Хэрэглэгчийн аюулгүй байдал бидний нэн тэргүүний зорилт хэвээр байна.'],
+  ['Оффис & Уулзалт', 'priority', 'тэргүүлэх зорилт, нэн тэргүүний зүйл', '/praɪˈɒr.ə.ti/', 'n.', 'Customer safety remains our highest priority.', 'Хэрэглэгчийн аюулгүй байдал бидний нэн тэргүүний зорилт хэвээр байна.'],
   ['Оффис & Уулзалт', 'efficient', 'үр ашигтай, бүтээмжтэй', '/ɪˈfɪʃ.ənt/', 'adj.', 'Short daily standups are an efficient way to sync.', 'Өдөр тутмын богино уулзалт бол ажлаа уялдуулах үр ашигтай арга.'],
   ['Оффис & Уулзалт', 'delegate', 'ажил даалгах, эрх шилжүүлэх', '/ˈdel.ɪ.ɡeɪt/', 'v.', 'Good leaders know how to delegate routine tasks.', 'Сайн удирдагчид өдөр тутмын ажлыг хэрхэн шилжүүлэхийг мэддэг.'],
   // Санхүү & Гэрээ
@@ -27,7 +27,7 @@ export const WORK_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.' |
   ['Санхүү & Гэрээ', 'negotiate', 'хэлэлцээр хийх', '/nɪˈɡəʊ.ʃi.eɪt/', 'v.', 'Both companies met to negotiate fair terms.', 'Хоёр компани шударга нөхцөлөөр хэлэлцээр хийхээр уулзсан.'],
   ['Санхүү & Гэрээ', 'invest', 'хөрөнгө оруулах', '/ɪnˈvest/', 'v.', 'We should invest more in employee training.', 'Бид ажилчдын сургалтад илүү хөрөнгө оруулах хэрэгтэй.'],
   ['Санхүү & Гэрээ', 'quarterly', 'улирал тутмын', '/ˈkwɔː.təl.i/', 'adj.', 'The finance team published quarterly results.', 'Санхүүгийн баг улирал тутмын үр дүнгээ нийтэллээ.'],
-  ['Санхүү & Гэрээ', 'penalty', 'торгууль, шийтгэл', '/ˈpen.əl.ti/', 'n.', 'Late delivery carries a five percent penalty.', 'Хугацаа хэтрүүлбэл таван хувийн торгуультай.'],
+  ['Санхүү & Гэрээ', 'penalty', 'торгууль, шийтгэл', '/ˈpen.əl.ti/', 'n.', 'Late delivery carries a five percent penalty.', 'Хүргэлт хоцорвол таван хувийн торгуультай.'],
   ['Санхүү & Гэрээ', 'asset', 'хөрөнгө, үнэ цэнтэй зүйл', '/ˈæs.et/', 'n.', 'Skilled engineers are the company\'s top asset.', 'Чадварлаг инженерүүд бол компанийн хамгийн үнэ цэнтэй хөрөнгө.'],
   ['Санхүү & Гэрээ', 'audit', 'аудит, санхүүгийн шалгалт', '/ˈɔː.dɪt/', 'n.', 'The annual financial audit starts next week.', 'Жилийн санхүүгийн аудит ирэх долоо хоногт эхэлнэ.'],
   // Манлайлал & Харилцаа
@@ -57,7 +57,7 @@ export const WORK_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.' |
   ['Оффис & Уулзалт', 'career', 'ажил мэргэжлийн замнал', '/kəˈrɪər/', 'n.', 'She wants a career in medicine.', 'Тэр анагаах ухаанд ажил мэргэжлээ хөгжүүлэхийг хүсдэг.'],
   ['Оффис & Уулзалт', 'resign', 'ажлаасаа гарах', '/rɪˈzaɪn/', 'v.', 'He decided to resign from his job.', 'Тэр ажлаасаа гарахаар шийдсэн.'],
   // Санхүү & Гэрээ
-  ['Санхүү & Гэрээ', 'loan', 'зээл', '/ləʊn/', 'n.', 'We took a loan to buy a house.', 'Бид байр авахын тулд зээл авсан.'],
+  ['Санхүү & Гэрээ', 'loan', 'зээл', '/ləʊn/', 'n.', 'We took a loan to buy a house.', 'Бид байшин авахын тулд зээл авсан.'],
   ['Санхүү & Гэрээ', 'debt', 'өр', '/det/', 'n.', 'He paid all his debt.', 'Тэр бүх өрөө төлсөн.'],
   ['Санхүү & Гэрээ', 'tax', 'татвар', '/tæks/', 'n.', 'Everyone must pay tax.', 'Хүн бүр татвар төлөх ёстой.'],
   ['Санхүү & Гэрээ', 'payment', 'төлбөр', '/ˈpeɪ.mənt/', 'n.', 'The payment is due on Friday.', 'Төлбөрийг баасан гаригт төлөх ёстой.'],
@@ -67,10 +67,10 @@ export const WORK_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.' |
   ['Санхүү & Гэрээ', 'savings', 'хадгаламж', '/ˈseɪ.vɪŋz/', 'n.', 'She keeps her savings in the bank.', 'Тэр хадгаламжаа банкинд хадгалдаг.'],
   ['Санхүү & Гэрээ', 'insurance', 'даатгал', '/ɪnˈʃɔː.rəns/', 'n.', 'Do you have car insurance?', 'Танд машины даатгал бий юу?'],
   ['Санхүү & Гэрээ', 'bankrupt', 'дампуурсан', '/ˈbæŋk.rʌpt/', 'adj.', 'The shop went bankrupt last year.', 'Тэр дэлгүүр өнгөрсөн жил дампуурсан.'],
-  ['Санхүү & Гэрээ', 'deposit', 'хадгаламж, барьцаа мөнгө', '/dɪˈpɒz.ɪt/', 'n.', 'You need to pay a deposit first.', 'Эхлээд барьцаа мөнгө төлөх хэрэгтэй.'],
+  ['Санхүү & Гэрээ', 'deposit', 'барьцаа мөнгө, урьдчилгаа; хадгаламж', '/dɪˈpɒz.ɪt/', 'n.', 'You need to pay a deposit first.', 'Эхлээд барьцаа мөнгө төлөх хэрэгтэй.'],
   ['Санхүү & Гэрээ', 'cash', 'бэлэн мөнгө', '/kæʃ/', 'n.', 'Do you pay by card or cash?', 'Та картаар уу, бэлнээр төлөх үү?'],
   // Манлайлал & Харилцаа
-  ['Манлайлал & Харилцаа', 'leader', 'удирдагч, манлайлагч', '/ˈliː.dər/', 'n.', 'She is a good team leader.', 'Тэр сайн багийн удирдагч.'],
+  ['Манлайлал & Харилцаа', 'leader', 'удирдагч, манлайлагч', '/ˈliː.dər/', 'n.', 'She is a good team leader.', 'Тэр бол багийн сайн удирдагч.'],
   ['Манлайлал & Харилцаа', 'goal', 'зорилго', '/ɡəʊl/', 'n.', 'My goal is to learn English.', 'Миний зорилго бол англи хэл сурах.'],
   ['Манлайлал & Харилцаа', 'skill', 'ур чадвар', '/skɪl/', 'n.', 'Communication is an important skill.', 'Харилцаа бол чухал ур чадвар.'],
   ['Манлайлал & Харилцаа', 'experience', 'туршлага', '/ɪkˈspɪə.ri.əns/', 'n.', 'He has ten years of experience.', 'Тэр арван жилийн туршлагатай.'],
@@ -97,7 +97,7 @@ export const WORK_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.' |
   ['Бизнес & Зах зээл', 'growth', 'өсөлт', '/ɡrəʊθ/', 'n.', 'The country had fast growth.', 'Тэр улс хурдан өсөлттэй байсан.'],
   ['Бизнес & Зах зээл', 'export', 'экспортлох', '/ɪkˈspɔːt/', 'v.', 'Mongolia exports cashmere.', 'Монгол ноолуур экспортолдог.'],
   // Ажил мэргэжил
-  ['Ажил мэргэжил', 'apply', 'өргөдөл гаргах', '/əˈplaɪ/', 'v.', 'I want to apply for this job.', 'Би энэ ажилд өргөдөл гаргамаар байна.'],
+  ['Ажил мэргэжил', 'apply', 'өргөдөл гаргах; хэрэглэх', '/əˈplaɪ/', 'v.', 'I want to apply for this job.', 'Би энэ ажилд өргөдөл гаргамаар байна.'],
   ['Ажил мэргэжил', 'position', 'албан тушаал, ажлын байр', '/pəˈzɪʃ.ən/', 'n.', 'She got a new position.', 'Тэр шинэ албан тушаалд томилогдсон.'],
   ['Ажил мэргэжил', 'qualified', 'мэргэшсэн, мэргэжлийн', '/ˈkwɒl.ɪ.faɪd/', 'adj.', 'We need a qualified nurse.', 'Бидэнд мэргэшсэн сувилагч хэрэгтэй.'],
   ['Ажил мэргэжил', 'shift', 'ээлж (ажлын)', '/ʃɪft/', 'n.', 'He works the night shift.', 'Тэр шөнийн ээлжинд ажилладаг.'],
@@ -110,7 +110,7 @@ export const WORK_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.' |
   ['Ажил мэргэжил', 'internship', 'дадлага (ажлын)', '/ˈɪn.tɜːn.ʃɪp/', 'n.', 'I did an internship at a bank.', 'Би банкинд дадлага хийсэн.'],
   ['Ажил мэргэжил', 'applicant', 'өргөдөл гаргагч', '/ˈæp.lɪ.kənt/', 'n.', 'There were many applicants for the job.', 'Тэр ажилд олон хүн өргөдөл гаргасан.'],
   ['Ажил мэргэжил', 'employer', 'ажил олгогч', '/ɪmˈplɔɪ.ər/', 'n.', 'My employer pays on time.', 'Миний ажил олгогч цалинг цагт нь өгдөг.'],
-  ['Ажил мэргэжил', 'wage', 'цалин, хөдөлмөрийн хөлс', '/weɪdʒ/', 'n.', 'The minimum wage went up.', 'Хөдөлмөрийн хөлсний доод хэмжээ өссөн.'],
+  ['Ажил мэргэжил', 'wage', 'хөлс, хөдөлмөрийн хөлс', '/weɪdʒ/', 'n.', 'The minimum wage went up.', 'Хөдөлмөрийн хөлсний доод хэмжээ өссөн.'],
   ['Ажил мэргэжил', 'deal', 'хэлцэл, тохиролцоо', '/diːl/', 'n.', 'We made a good deal.', 'Бид сайн хэлцэл хийсэн.'],
 ];
 

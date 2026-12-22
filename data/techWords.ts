@@ -5,13 +5,13 @@ import type { MnemonicEntry } from './vocabMnemonics';
 
 export const TECH_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.' | 'adv.' | 'phr.', string, string][] = [
   // Програм & Сүлжээ
-  ['Програм & Сүлжээ', 'algorithm', 'алгоритм, бодлогын дараалал', '/ˈæl.ɡə.rɪ.ðəm/', 'n.', 'A faster algorithm cut search time in half.', 'Илүү хурдан алгоритм хайлтын хугацааг хоёр дахин багасгасан.'],
+  ['Програм & Сүлжээ', 'algorithm', 'алгоритм', '/ˈæl.ɡə.rɪ.ðəm/', 'n.', 'A faster algorithm cut search time in half.', 'Илүү хурдан алгоритм хайлтын хугацааг хоёр дахин багасгасан.'],
   ['Програм & Сүлжээ', 'database', 'өгөгдлийн сан', '/ˈdeɪ.tə.beɪs/', 'n.', 'The database stores user scores securely.', 'Өгөгдлийн сан хэрэглэгчийн оноог аюулгүй хадгалдаг.'],
-  ['Програм & Сүлжээ', 'latency', 'саатал, хоцролт', '/ˈleɪ.tən.si/', 'n.', 'Low latency makes live duels feel instant.', 'Бага хоцролт нь шууд тулааныг агшин зуурын болгодог.'],
+  ['Програм & Сүлжээ', 'latency', 'хоцролт, саатал', '/ˈleɪ.tən.si/', 'n.', 'Low latency makes live duels feel instant.', 'Бага хоцролт нь шууд тулааныг агшин зуурын болгодог.'],
   ['Програм & Сүлжээ', 'encryption', 'шифрлэлт', '/ɪnˈkrɪp.ʃən/', 'n.', 'Strong encryption protects private messages.', 'Хүчтэй шифрлэлт хувийн зурвасыг хамгаалдаг.'],
   ['Програм & Сүлжээ', 'bandwidth', 'дамжуулах зурвасын өргөн', '/ˈbænd.wɪdθ/', 'n.', 'Video streaming consumes significant bandwidth.', 'Видео дамжуулалт зурвасын өргөнийг их зарцуулдаг.'],
-  ['Програм & Сүлжээ', 'deploy', 'байршуулах, ажиллуулах', '/dɪˈplɔɪ/', 'v.', 'We will deploy the updated app tonight.', 'Бид шинэчилсэн аппаа өнөө орой байршуулна.'],
-  ['Програм & Сүлжээ', 'authentication', 'баталгаажуулалт', '/ɔːˌθen.tɪˈkeɪ.ʃən/', 'n.', 'Two-factor authentication secures your account.', 'Хоёр шатлалт баталгаажуулалт таны бүртгэлийг хамгаална.'],
+  ['Програм & Сүлжээ', 'deploy', 'байршуулах, ашиглалтад оруулах', '/dɪˈplɔɪ/', 'v.', 'We will deploy the updated app tonight.', 'Бид шинэчилсэн аппаа өнөө орой байршуулна.'],
+  ['Програм & Сүлжээ', 'authentication', 'нэвтрэлт баталгаажуулалт, таниулалт', '/ɔːˌθen.tɪˈkeɪ.ʃən/', 'n.', 'Two-factor authentication secures your account.', 'Хоёр шатлалт баталгаажуулалт таны бүртгэлийг хамгаална.'],
   ['Програм & Сүлжээ', 'debug', 'алдаа засах', '/ˌdiːˈbʌɡ/', 'v.', 'It took an hour to debug the layout issue.', 'Зохиомжийн алдааг засахад нэг цаг зарцуулсан.'],
   ['Програм & Сүлжээ', 'protocol', 'протокол, харилцааны дүрэм', '/ˈprəʊ.tə.kɒl/', 'n.', 'HTTPS is the standard protocol for safe web browsing.', 'HTTPS бол аюулгүй вэб үзэх стандарт протокол юм.'],
   ['Програм & Сүлжээ', 'server', 'сервер, үйлчлэгч компьютер', '/ˈsɜː.vər/', 'n.', 'The server matches players within two seconds.', 'Сервер тоглогчдыг хоёр секундийн дотор холбодог.'],
@@ -32,14 +32,14 @@ export const TECH_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.' |
   ['Хиймэл оюун & Өгөгдөл', 'compute', 'тооцоолох', '/kəmˈpjuːt/', 'v.', 'Modern chips compute billions of operations per second.', 'Орчин үеийн чипүүд секундэд тэрбум үйлдэл тооцоолдог.'],
   // Шинжлэх ухаан & Инновац
   ['Шинжлэх ухаан & Инновац', 'renewable', 'сэргээгдэх', '/rɪˈnjuː.ə.bəl/', 'adj.', 'Solar and wind are clean renewable energy sources.', 'Нар болон салхи бол цэвэр сэргээгдэх эрчим хүчний эх үүсвэр.'],
-  ['Шинжлэх ухаан & Инновац', 'gravity', 'таталцлын хүч', '/ˈɡræv.ə.ti/', 'n.', 'Gravity keeps the planets orbiting the sun.', 'Таталцлын хүч гаригуудыг нарыг тойрон эргэхэд барьдаг.'],
+  ['Шинжлэх ухаан & Инновац', 'gravity', 'таталцал, таталцлын хүч', '/ˈɡræv.ə.ti/', 'n.', 'Gravity keeps the planets orbiting the sun.', 'Таталцлын хүч гаригуудыг нарыг тойрон эргүүлж байдаг.'],
   ['Шинжлэх ухаан & Инновац', 'molecule', 'молекул', '/ˈmɒl.ɪ.kjuːl/', 'n.', 'A water molecule contains two hydrogen atoms.', 'Усны молекул устөрөгчийн хоёр атом агуулдаг.'],
   ['Шинжлэх ухаан & Инновац', 'spectrum', 'спектр, цацрагийн хүрээ', '/ˈspek.trəm/', 'n.', 'Visible light makes up one part of the spectrum.', 'Харагдах гэрэл нь спектрийн нэг хэсгийг бүрдүүлдэг.'],
-  ['Шинжлэх ухаан & Инновац', 'breakthrough', 'шинэ нээлт, эргэлт', '/ˈbreɪk.θruː/', 'n.', 'Battery chemistry saw a major breakthrough this year.', 'Энэ жил батерейн химийн салбарт томоохон нээлт гарлаа.'],
+  ['Шинжлэх ухаан & Инновац', 'breakthrough', 'томоохон ололт, шинэ нээлт', '/ˈbreɪk.θruː/', 'n.', 'Battery chemistry saw a major breakthrough this year.', 'Энэ жил батерейн химийн салбарт томоохон нээлт гарлаа.'],
   ['Шинжлэх ухаан & Инновац', 'prototype', 'анхны загвар', '/ˈprəʊ.tə.taɪp/', 'n.', 'Engineers tested a working prototype in the lab.', 'Инженерүүд лабораторид ажилладаг анхны загварыг туршсан.'],
   ['Шинжлэх ухаан & Инновац', 'catalyst', 'хурдасгуур, катализатор', '/ˈkæt.əl.ɪst/', 'n.', 'Curiosity acts as a catalyst for scientific discovery.', 'Сониуч зан нь шинжлэх ухааны нээлтийн хурдасгуур болдог.'],
-  ['Шинжлэх ухаан & Инновац', 'velocity', 'хурд (чиглэлт)', '/vəˈlɒs.ə.ti/', 'n.', 'The rocket reached escape velocity above the atmosphere.', 'Пуужин агаар мандлаас дээш чөлөөлөгдөх хурдад хүрэв.'],
-  ['Шинжлэх ухаан & Инновац', 'ecosystem', 'экосистем', '/ˈiː.kəʊˌsɪs.təm/', 'n.', 'Wetlands support a delicate aquatic ecosystem.', 'Намгархаг газар эмзэг усны экосистемийг тэтгэдэг.'],
+  ['Шинжлэх ухаан & Инновац', 'velocity', 'хурд (чиглэлтэй)', '/vəˈlɒs.ə.ti/', 'n.', 'The rocket reached escape velocity above the atmosphere.', 'Пуужин агаар мандлаас дээш гарч, дэлхийн таталцлаас гарах хурдад хүрэв.'],
+  ['Шинжлэх ухаан & Инновац', 'ecosystem', 'экосистем', '/ˈiː.kəʊˌsɪs.təm/', 'n.', 'Wetlands support a delicate aquatic ecosystem.', 'Намгархаг газар усны эмзэг экосистемийг тэтгэдэг.'],
   ['Шинжлэх ухаан & Инновац', 'orbit', 'тойрог зам', '/ˈɔː.bɪt/', 'n.', 'Weather satellites stay in steady Earth orbit.', 'Цаг агаарын хиймэл дагуулууд дэлхийн тогтвортой тойрог замд байдаг.'],
   ['Шинжлэх ухаан & Инновац', 'sensor', 'мэдрэгч', '/ˈsen.sər/', 'n.', 'The temperature sensor sends readings every minute.', 'Температурын мэдрэгч минут бүр заалт илгээдэг.'],
   ['Шинжлэх ухаан & Инновац', 'emit', 'ялгаруулах, цацруулах', '/iˈmɪt/', 'v.', 'Electric buses emit zero tailpipe pollution.', 'Цахилгаан автобус яндангийн утаа огт ялгаруулдаггүй.'],
@@ -79,7 +79,7 @@ export const TECH_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.' |
   ['Шинжлэх ухаан & Инновац', 'atom', 'атом', '/ˈæt.əm/', 'n.', 'Everything is made of atoms.', 'Бүх зүйл атомаас бүтдэг.'],
   ['Шинжлэх ухаан & Инновац', 'planet', 'гараг', '/ˈplæn.ɪt/', 'n.', 'Mars is a red planet.', 'Ангараг бол улаан гараг.'],
   // Төхөөрөмж & Хэрэглээ
-  ['Төхөөрөмж & Хэрэглээ', 'screen', 'дэлгэц', '/skriːn/', 'n.', 'The screen is too bright.', 'Дэлгэц хэтэрхий гэрэлтэй байна.'],
+  ['Төхөөрөмж & Хэрэглээ', 'screen', 'дэлгэц', '/skriːn/', 'n.', 'The screen is too bright.', 'Дэлгэц хэтэрхий тод байна.'],
   ['Төхөөрөмж & Хэрэглээ', 'keyboard', 'гар (компьютерын)', '/ˈkiː.bɔːd/', 'n.', 'My keyboard is broken.', 'Миний компьютерын гар эвдэрсэн.'],
   ['Төхөөрөмж & Хэрэглээ', 'laptop', 'зөөврийн компьютер', '/ˈlæp.tɒp/', 'n.', 'I do my homework on a laptop.', 'Би даалгавраа зөөврийн компьютер дээр хийдэг.'],
   ['Төхөөрөмж & Хэрэглээ', 'camera', 'камер, зургийн аппарат', '/ˈkæm.rə/', 'n.', 'She bought a new camera.', 'Тэр шинэ камер худалдаж авсан.'],
@@ -111,7 +111,7 @@ export const TECH_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj.' |
   ['Интернэт & Аюулгүй байдал', 'delete', 'устгах', '/dɪˈliːt/', 'v.', 'Delete the old messages.', 'Хуучин мессежүүдийг устга.'],
   ['Интернэт & Аюулгүй байдал', 'settings', 'тохиргоо', '/ˈset.ɪŋz/', 'n.', 'Change the language in settings.', 'Тохиргоонд хэлээ өөрчил.'],
   ['Интернэт & Аюулгүй байдал', 'user', 'хэрэглэгч', '/ˈjuː.zər/', 'n.', 'The app has a million users.', 'Аппыг сая хэрэглэгч ашигладаг.'],
-  ['Интернэт & Аюулгүй байдал', 'connect', 'холбох', '/kəˈnekt/', 'v.', 'Connect your phone to the WiFi.', 'Утсаа WiFi-д холбо.'],
+  ['Интернэт & Аюулгүй байдал', 'connect', 'холбох, холбогдох', '/kəˈnekt/', 'v.', 'Connect your phone to the WiFi.', 'Утсаа WiFi-д холбо.'],
 ];
 
 export const TECH_MNEMONICS: Record<string, MnemonicEntry> = {
