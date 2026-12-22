@@ -363,7 +363,9 @@
       "en": "Please give me a glass of water.",
       "mn": "Надад нэг аяга ус өгөөч."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "hydrate"
+    ]
   },
   {
     "id": 16,
@@ -555,7 +557,9 @@
       "en": "Mongolian food is delicious.",
       "mn": "Монгол хоол амттай."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "breakfast"
+    ]
   },
   {
     "id": 24,
@@ -1289,7 +1293,9 @@
       "en": "Come here, please.",
       "mn": "Наашаа ирээч."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "arrive"
+    ]
   },
   {
     "id": 54,
@@ -2732,7 +2738,7 @@
     "pos_mn": [
       "үйл үг"
     ],
-    "meaning_mn": "санах, цээжлэх",
+    "meaning_mn": "санах, санаж байх",
     "ipa": "/rɪˈmem.bər/",
     "pron_mn": "римэмбэр",
     "keyword_mn": "ремонт",
@@ -2902,7 +2908,7 @@
     "pos_mn": [
       "үйл үг"
     ],
-    "meaning_mn": "хүрэлцэн ирэх",
+    "meaning_mn": "ирэх, хүрч ирэх",
     "ipa": "/əˈraɪv/",
     "pron_mn": "эрайв",
     "keyword_mn": "арай",
@@ -2915,7 +2921,9 @@
       "en": "What time does the train arrive at the station?",
       "mn": "Галт тэрэг буудалд хэдэн цагт ирэх вэ?"
     },
-    "avoid_with": []
+    "avoid_with": [
+      "come"
+    ]
   },
   {
     "id": 121,
@@ -3118,7 +3126,7 @@
     "pos_mn": [
       "тэмдэг нэр"
     ],
-    "meaning_mn": "тод гэрэлтэй",
+    "meaning_mn": "тод, гэрэлтэй",
     "ipa": "/braɪt/",
     "pron_mn": "брайт",
     "keyword_mn": "бүрээ",
@@ -3152,7 +3160,7 @@
       "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a quiet library where an old man sneezes and all the books on the shelves put tiny fingers to their lips"
     },
     "example": {
-      "en": "The library is the most quiet place to focus.",
+      "en": "The library is the quietest place to focus.",
       "mn": "Номын сан бол төвлөрөх хамгийн нам гүм газар."
     },
     "avoid_with": []
@@ -3225,7 +3233,7 @@
     },
     "example": {
       "en": "This pocket phrasebook is very useful for travelers.",
-      "mn": "Энэ халаасны ярианы дэвтэр аялагчдад маш ашиг тустай."
+      "mn": "Энэ халаасны харилцан ярианы гарын авлага аялагчдад маш хэрэгтэй."
     },
     "avoid_with": []
   },
@@ -3395,9 +3403,7 @@
       "en": "Our teacher explains everything clearly.",
       "mn": "Манай багш бүх зүйлийг ойлгомжтой тайлбарладаг."
     },
-    "avoid_with": [
-      "mentor"
-    ]
+    "avoid_with": []
   },
   {
     "id": 141,
@@ -3563,7 +3569,7 @@
     },
     "example": {
       "en": "Mom was angry about the broken window.",
-      "mn": "Хагарсан цонхны төлөө ээж уурласан."
+      "mn": "Цонх хагарсанд ээж уурласан."
     },
     "avoid_with": []
   },
@@ -3589,7 +3595,9 @@
       "en": "Please sit down and open your books.",
       "mn": "Сууж, номоо нээнэ үү."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "posture"
+    ]
   },
   {
     "id": 149,
@@ -3613,7 +3621,9 @@
       "en": "We stand in line for the bus.",
       "mn": "Бид автобусны дараалалд зогсдог."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "posture"
+    ]
   },
   {
     "id": 150,
@@ -4019,7 +4029,7 @@
     },
     "example": {
       "en": "She always drinks tea in the morning.",
-      "mn": "Тэр өглөө бүр үргэлж цай уудаг."
+      "mn": "Тэр өглөө үргэлж цай уудаг."
     },
     "avoid_with": []
   },
@@ -4874,7 +4884,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "суудлын тасалбар",
+    "meaning_mn": "онгоцонд суух тасалбар",
     "ipa": "/ˈbɔː.dɪŋ pɑːs/",
     "pron_mn": "боодинг паас",
     "keyword_mn": "боодол",
@@ -4946,7 +4956,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "хөдлөх цаг, явах",
+    "meaning_mn": "явах, хөдлөх (нислэг, галт тэрэг)",
     "ipa": "/dɪˈpɑː.tʃər/",
     "pron_mn": "дипаачэр",
     "keyword_mn": "бачимдах",
@@ -4957,7 +4967,7 @@
     },
     "example": {
       "en": "The departure screen shows gate twelve.",
-      "mn": "Хөдлөх цагийн дэлгэц арван хоёрдугаар хаалгыг зааж байна."
+      "mn": "Нислэгийн мэдээллийн дэлгэц дээр 12-р хаалга гэж харагдаж байна."
     },
     "avoid_with": [
       "go"
@@ -4972,7 +4982,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "гаалийн шалгалт",
+    "meaning_mn": "гааль, гаалийн шалгалт",
     "ipa": "/ˈkʌs.təmz/",
     "pron_mn": "кастэмз",
     "keyword_mn": "костюм",
@@ -5295,7 +5305,7 @@
     },
     "example": {
       "en": "The homemade dumplings smelled delicious.",
-      "mn": "Гэрийн банш маш амттай үнэртэж байлаа."
+      "mn": "Гэрийн банш амттай үнэр ханхалж байлаа."
     },
     "avoid_with": []
   },
@@ -5332,7 +5342,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "мөнгө буцаан олголт",
+    "meaning_mn": "мөнгө буцаалт",
     "ipa": "/ˈriː.fʌnd/",
     "pron_mn": "рийфанд",
     "keyword_mn": "панда",
@@ -5343,7 +5353,7 @@
     },
     "example": {
       "en": "The shop offered a full refund for the broken mug.",
-      "mn": "Дэлгүүр хагарсан аяганд бүрэн буцаан олголт өгсөн."
+      "mn": "Дэлгүүр хагарсан аяганы мөнгийг бүтнээр нь буцааж өгсөн."
     },
     "avoid_with": []
   },
@@ -5572,7 +5582,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "урьдчилсан цаг авалт",
+    "meaning_mn": "товлосон цаг, уулзалт (эмч гэх мэт)",
     "ipa": "/əˈpɔɪnt.mənt/",
     "pron_mn": "эпойнтмэнт",
     "keyword_mn": "ой",
@@ -5585,7 +5595,9 @@
       "en": "I booked a dental appointment for Friday morning.",
       "mn": "Би баасан гарагийн өглөө шүдний эмчид цаг авлаа."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "meeting"
+    ]
   },
   {
     "id": 232,
@@ -5620,7 +5632,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "биеийн галбир, суулт",
+    "meaning_mn": "биеийн байрлал (суух, зогсох)",
     "ipa": "/ˈpɒs.tʃər/",
     "pron_mn": "поосчэр",
     "keyword_mn": "постер",
@@ -5633,7 +5645,10 @@
       "en": "Adjust your chair to maintain healthy posture.",
       "mn": "Зөв суултаа хадгалахын тулд сандлаа тохируулаарай."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "sit",
+      "stand"
+    ]
   },
   {
     "id": 234,
@@ -5644,7 +5659,7 @@
     "pos_mn": [
       "үйл үг"
     ],
-    "meaning_mn": "ус шингэнээр хангах",
+    "meaning_mn": "шингэн (ус) хангалттай уух",
     "ipa": "/haɪˈdreɪt/",
     "pron_mn": "хайдрэйт",
     "keyword_mn": "хайрга",
@@ -5657,7 +5672,9 @@
       "en": "Remember to hydrate during warm summer days.",
       "mn": "Зуны халуун өдрүүдэд шингэн сайн уухаа санаарай."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "water"
+    ]
   },
   {
     "id": 235,
@@ -5799,7 +5816,7 @@
     },
     "example": {
       "en": "Our hotel is near the beach.",
-      "mn": "Манай зочид буудал далайн эрэг дээр байдаг."
+      "mn": "Манай зочид буудал далайн эргийн ойролцоо байдаг."
     },
     "avoid_with": []
   },
@@ -6032,7 +6049,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "өглөөний цай",
+    "meaning_mn": "өглөөний цай (хоол)",
     "ipa": "/ˈbrek.fəst/",
     "pron_mn": "брэкфаст",
     "keyword_mn": "брейк",
@@ -6045,7 +6062,9 @@
       "en": "I eat eggs for breakfast.",
       "mn": "Би өглөөний цайндаа өндөг иддэг."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "food"
+    ]
   },
   {
     "id": 251,
@@ -6224,7 +6243,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "толгой өвдөх",
+    "meaning_mn": "толгойн өвдөлт",
     "ipa": "/ˈhed.eɪk/",
     "pron_mn": "хэдэйк",
     "keyword_mn": "хэдэн",
@@ -6379,7 +6398,7 @@
     },
     "example": {
       "en": "The rent is due on Monday.",
-      "mn": "Түрээсээ даваа гаригт төлөх ёстой."
+      "mn": "Түрээсийн төлбөрийг даваа гарагт төлөх ёстой."
     },
     "avoid_with": []
   },
@@ -6584,7 +6603,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "хүрэм, куртик",
+    "meaning_mn": "хүрэм, куртка",
     "ipa": "/ˈdʒæk.ɪt/",
     "pron_mn": "жакит",
     "keyword_mn": "жаахан",
@@ -7064,7 +7083,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "амралтын өдөр",
+    "meaning_mn": "амралтын өдрүүд (бямба, ням)",
     "ipa": "/ˌwiːkˈend/",
     "pron_mn": "вийкэнд",
     "keyword_mn": "викинг",
@@ -7448,7 +7467,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "хурлын тэмдэглэл",
+    "meaning_mn": "минут; (minutes) хурлын тэмдэглэл",
     "ipa": "/ˈmɪn.ɪt/",
     "pron_mn": "минит",
     "keyword_mn": "минут",
@@ -7472,7 +7491,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "нэн тэргүүний зүйл",
+    "meaning_mn": "нэн тэргүүний ач холбогдол",
     "ipa": "/praɪˈɒr.ə.ti/",
     "pron_mn": "прайорити",
     "keyword_mn": "орой",
@@ -7496,18 +7515,18 @@
     "pos_mn": [
       "тэмдэг нэр"
     ],
-    "meaning_mn": "үр дүнтэй, хэмнэлттэй",
+    "meaning_mn": "үр ашигтай, бүтээмжтэй",
     "ipa": "/ɪˈfɪʃ.ənt/",
     "pron_mn": "ифишэнт",
     "keyword_mn": "эфир",
-    "mnemonic_mn": "Үр дүнтэй хөтлөгч нэг эфирт арван зочинтой нэгэн зэрэг ярилцлага хийж амжив.",
+    "mnemonic_mn": "Үр ашигтай хөтлөгч нэг эфирт арван зочинтой нэгэн зэрэг ярилцлага хийж амжив.",
     "image": {
       "file": "images/0311-efficient.webp",
       "prompt": "Funny cartoon illustration for a vocabulary memory card. Flat vector style, bold clean outlines, bright cheerful colors, simple plain light background, exaggerated expressions, one clear scene, square 1:1. Absolutely no text, no letters, no numbers, no words anywhere in the image. Scene: a TV host with many arms like an octopus interviewing ten guests at once"
     },
     "example": {
       "en": "Short daily standups are an efficient way to sync.",
-      "mn": "Өдөр тутмын богино уулзалт бол уялдах үр дүнтэй арга."
+      "mn": "Өдөр тутмын богино уулзалт бол ажлаа уялдуулах үр ашигтай арга."
     },
     "avoid_with": []
   },
@@ -7520,7 +7539,7 @@
     "pos_mn": [
       "үйл үг"
     ],
-    "meaning_mn": "эрх үүрэг шилжүүлэх",
+    "meaning_mn": "ажил даалгах, эрх шилжүүлэх",
     "ipa": "/ˈdel.ɪ.ɡeɪt/",
     "pron_mn": "дэлигэйт",
     "keyword_mn": "дэл",
@@ -7651,7 +7670,7 @@
     },
     "example": {
       "en": "The project finished cleanly under budget.",
-      "mn": "Төсөл төсөвтөө багтан амжилттай дууссан."
+      "mn": "Төсөл төсвөөсөө хэтрэлгүй, хэмнэлттэй дууссан."
     },
     "avoid_with": []
   },
@@ -7856,7 +7875,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "санал шүүмж, эргэх холбоо",
+    "meaning_mn": "санал хүсэлт, эргэх холбоо",
     "ipa": "/ˈfiːd.bæk/",
     "pron_mn": "фийдбэк",
     "keyword_mn": "хийд",
@@ -7867,7 +7886,7 @@
     },
     "example": {
       "en": "Constructive feedback helps everyone grow faster.",
-      "mn": "Ажил хэрэгч санал шүүмж хүн бүрийг хурдан өсөхөд тусалдаг."
+      "mn": "Бүтээлч санал хүсэлт хүн бүрийг хурдан хөгжихөд тусалдаг."
     },
     "avoid_with": []
   },
@@ -7928,7 +7947,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "зөвлөн туслагч, багш",
+    "meaning_mn": "зөвлөгч, ментор",
     "ipa": "/ˈmen.tɔːr/",
     "pron_mn": "мэнтоор",
     "keyword_mn": "ментол",
@@ -7941,9 +7960,7 @@
       "en": "Having an experienced mentor saves years of trial.",
       "mn": "Туршлагатай зөвлөхтэй байх нь олон жилийн алдааг хэмнэдэг."
     },
-    "avoid_with": [
-      "teacher"
-    ]
+    "avoid_with": []
   },
   {
     "id": 330,
@@ -8137,7 +8154,9 @@
       "en": "The meeting starts at ten.",
       "mn": "Хурал арван цагт эхэлнэ."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "appointment"
+    ]
   },
   {
     "id": 338,
@@ -8358,7 +8377,9 @@
       "en": "He gets his salary every month.",
       "mn": "Тэр сар бүр цалингаа авдаг."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "wage"
+    ]
   },
   {
     "id": 347,
@@ -8369,7 +8390,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "ажил мэргэжлийн зам",
+    "meaning_mn": "ажил мэргэжлийн замнал",
     "ipa": "/kəˈrɪər/",
     "pron_mn": "кэриэр",
     "keyword_mn": "карьер",
@@ -8835,7 +8856,7 @@
     "pos_mn": [
       "үйл үг"
     ],
-    "meaning_mn": "урамшуулах, урам өгөх",
+    "meaning_mn": "урам зориг өгөх, сэдэлжүүлэх",
     "ipa": "/ˈməʊ.tɪ.veɪt/",
     "pron_mn": "моутивэйт",
     "keyword_mn": "мотоцикл",
@@ -9199,7 +9220,7 @@
     "pos_mn": [
       "үйл үг"
     ],
-    "meaning_mn": "эхлүүлэх, хөөргөх",
+    "meaning_mn": "гаргах, нээлтээ хийх; хөөргөх",
     "ipa": "/lɔːntʃ/",
     "pron_mn": "лоонч",
     "keyword_mn": "ланч",
@@ -9635,7 +9656,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "цагийн хөлс",
+    "meaning_mn": "цалин, хөдөлмөрийн хөлс",
     "ipa": "/weɪdʒ/",
     "pron_mn": "вэйж",
     "keyword_mn": "вагон",
@@ -9648,7 +9669,9 @@
       "en": "The minimum wage went up.",
       "mn": "Хөдөлмөрийн хөлсний доод хэмжээ өссөн."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "salary"
+    ]
   },
   {
     "id": 400,
@@ -10817,7 +10840,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "үүлэн сан (cloud)",
+    "meaning_mn": "үүл; үүлэн технологи (cloud)",
     "ipa": "/klaʊd/",
     "pron_mn": "клауд",
     "keyword_mn": "клоун",
@@ -10952,7 +10975,9 @@
       "en": "I read digital books on my phone.",
       "mn": "Би утсандаа цахим ном уншдаг."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "virtual"
+    ]
   },
   {
     "id": 454,
@@ -10963,7 +10988,7 @@
     "pos_mn": [
       "тэмдэг нэр"
     ],
-    "meaning_mn": "виртуал, хийсвэр",
+    "meaning_mn": "виртуал, цахим (бодит бус)",
     "ipa": "/ˈvɜː.tʃu.əl/",
     "pron_mn": "вөөчуэл",
     "keyword_mn": "бөөцийлөх",
@@ -10976,7 +11001,9 @@
       "en": "We had a virtual meeting.",
       "mn": "Бид онлайн хурал хийсэн."
     },
-    "avoid_with": []
+    "avoid_with": [
+      "digital"
+    ]
   },
   {
     "id": 455,
@@ -11495,7 +11522,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "чанга яригч",
+    "meaning_mn": "чанга яригч; илтгэгч",
     "ipa": "/ˈspiː.kər/",
     "pron_mn": "спийкэр",
     "keyword_mn": "сүх",
@@ -11593,7 +11620,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "санах ой",
+    "meaning_mn": "санах ой; дурсамж",
     "ipa": "/ˈmem.ər.i/",
     "pron_mn": "мэмэри",
     "keyword_mn": "мем",
@@ -11737,7 +11764,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "бүртгэл, данс (сайтын)",
+    "meaning_mn": "бүртгэл; (банкны) данс",
     "ipa": "/əˈkaʊnt/",
     "pron_mn": "экаунт",
     "keyword_mn": "хаан",
@@ -12315,7 +12342,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "хувьсагч хүчин зүйл",
+    "meaning_mn": "хувьсагч",
     "ipa": "/ˈveə.ri.ə.bəl/",
     "pron_mn": "вээриэбэл",
     "keyword_mn": "варенье",
@@ -12339,7 +12366,7 @@
     "pos_mn": [
       "тэмдэг нэр"
     ],
-    "meaning_mn": "туршилтаар батлагдсан",
+    "meaning_mn": "эмпирик, ажиглалт туршилтад суурилсан",
     "ipa": "/ɪmˈpɪr.ɪ.kəl/",
     "pron_mn": "эмпирикэл",
     "keyword_mn": "эмээ",
@@ -12991,7 +13018,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "диплом, дипломын ажил",
+    "meaning_mn": "дипломын ажил, диссертаци; гол санаа",
     "ipa": "/ˈθiː.sɪs/",
     "pron_mn": "сийсис",
     "keyword_mn": "сийсэн",
@@ -13100,7 +13127,7 @@
     },
     "example": {
       "en": "He does research on bees.",
-      "mn": "Тэр зөгий судалдаг."
+      "mn": "Тэр зөгийн талаар судалгаа хийдэг."
     },
     "avoid_with": [
       "survey"
@@ -13442,7 +13469,7 @@
     "pos_mn": [
       "нэр үг"
     ],
-    "meaning_mn": "хураангуй (өгүүллийн)",
+    "meaning_mn": "хураангуй (өгүүллийн); хийсвэр",
     "ipa": "/ˈæb.strækt/",
     "pron_mn": "эбстрэкт",
     "keyword_mn": "абстракт",
@@ -13962,7 +13989,7 @@
     },
     "example": {
       "en": "The ratio of boys to girls is 1 to 2.",
-      "mn": "Хөвгүүд охидын харьцаа 1:2."
+      "mn": "Хөвгүүд, охидын харьцаа 1:2 байна."
     },
     "avoid_with": [
       "proportion"

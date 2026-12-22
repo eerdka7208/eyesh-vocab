@@ -14,8 +14,8 @@ export const ACADEMIC_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj
   ['Судалгаа & Баримт', 'phenomenon', 'үзэгдэл', '/fəˈnɒm.ɪ.nən/', 'n.', 'Urban heat islands are a well-studied phenomenon.', 'Хотын дулааны арал бол сайтар судлагдсан үзэгдэл юм.'],
   ['Судалгаа & Баримт', 'criterion', 'шалгуур үзүүлэлт', '/kraɪˈtɪə.ri.ən/', 'n.', 'Clarity is the primary grading criterion.', 'Тодорхой байдал бол үнэлгээний үндсэн шалгуур.'],
   ['Судалгаа & Баримт', 'correlation', 'харилцан хамаарал', '/ˌkɒr.əˈleɪ.ʃən/', 'n.', 'The study found a positive correlation between sleep and recall.', 'Нойр болон санах ой хоёрын хооронд эерэг хамаарал байгааг судалгаа харуулжээ.'],
-  ['Судалгаа & Баримт', 'variable', 'хувьсагч хүчин зүйл', '/ˈveə.ri.ə.bəl/', 'n.', 'Keep every variable constant except temperature.', 'Температураас бусад бүх хувьсагчийг тогтмол байлгаарай.'],
-  ['Судалгаа & Баримт', 'empirical', 'туршилтаар батлагдсан', '/ɪmˈpɪr.ɪ.kəl/', 'adj.', 'Empirical observation forms the core of modern science.', 'Туршилтын ажиглалт орчин үеийн шинжлэх ухааны цөмийг бүрдүүлдэг.'],
+  ['Судалгаа & Баримт', 'variable', 'хувьсагч', '/ˈveə.ri.ə.bəl/', 'n.', 'Keep every variable constant except temperature.', 'Температураас бусад бүх хувьсагчийг тогтмол байлгаарай.'],
+  ['Судалгаа & Баримт', 'empirical', 'эмпирик, ажиглалт туршилтад суурилсан', '/ɪmˈpɪr.ɪ.kəl/', 'adj.', 'Empirical observation forms the core of modern science.', 'Туршилтын ажиглалт орчин үеийн шинжлэх ухааны цөмийг бүрдүүлдэг.'],
   ['Судалгаа & Баримт', 'relevant', 'холбогдох, хамааралтай', '/ˈrel.ə.vənt/', 'adj.', 'Only include facts directly relevant to the thesis.', 'Зөвхөн сэдэвтэй шууд хамааралтай баримтуудыг оруулна уу.'],
   // Шинжилгээ & Аргумент
   ['Шинжилгээ & Аргумент', 'analyze', 'задлан шинжлэх', '/ˈæn.əl.aɪz/', 'v.', 'Let us analyze the causes behind the trend.', 'Энэ хандлагын цаадах шалтгааныг задлан шинжилье.'],
@@ -45,11 +45,11 @@ export const ACADEMIC_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj
   ['Нийгэм & Боловсрол', 'policy', 'бодлого', '/ˈpɒl.ə.si/', 'n.', 'The school introduced a strict phone-free policy.', 'Сургууль утасгүй орчны хатуу бодлого нэвтрүүлсэн.'],
   // Сурлага & Бичвэр
   ['Сурлага & Бичвэр', 'essay', 'эссэ, зохион бичлэг', '/ˈes.eɪ/', 'n.', 'Write an essay about your city.', 'Хотынхоо тухай эссэ бич.'],
-  ['Сурлага & Бичвэр', 'thesis', 'диплом, дипломын ажил', '/ˈθiː.sɪs/', 'n.', 'She is writing her thesis on climate.', 'Тэр уур амьсгалын тухай дипломын ажил бичиж байна.'],
+  ['Сурлага & Бичвэр', 'thesis', 'дипломын ажил, диссертаци; гол санаа', '/ˈθiː.sɪs/', 'n.', 'She is writing her thesis on climate.', 'Тэр уур амьсгалын тухай дипломын ажил бичиж байна.'],
   ['Сурлага & Бичвэр', 'lecture', 'лекц', '/ˈlek.tʃər/', 'n.', 'The lecture starts at nine.', 'Лекц есөн цагт эхэлнэ.'],
   ['Сурлага & Бичвэр', 'seminar', 'семинар', '/ˈsem.ɪ.nɑːr/', 'n.', 'We have a seminar on Friday.', 'Бид баасан гаригт семинартай.'],
   ['Сурлага & Бичвэр', 'assignment', 'даалгавар', '/əˈsaɪn.mənt/', 'n.', 'Hand in your assignment tomorrow.', 'Даалгавраа маргааш өгөөрэй.'],
-  ['Сурлага & Бичвэр', 'research', 'судалгаа', '/rɪˈsɜːtʃ/', 'n.', 'He does research on bees.', 'Тэр зөгий судалдаг.'],
+  ['Сурлага & Бичвэр', 'research', 'судалгаа', '/rɪˈsɜːtʃ/', 'n.', 'He does research on bees.', 'Тэр зөгийн талаар судалгаа хийдэг.'],
   ['Сурлага & Бичвэр', 'source', 'эх сурвалж', '/sɔːs/', 'n.', 'Always check your source.', 'Эх сурвалжаа үргэлж шалга.'],
   ['Сурлага & Бичвэр', 'quote', 'ишлэл, эшлэл', '/kwəʊt/', 'n.', 'Use a quote from the book.', 'Номноос ишлэл ашигла.'],
   ['Сурлага & Бичвэр', 'define', 'тодорхойлох', '/dɪˈfaɪn/', 'v.', 'Can you define this word?', 'Чи энэ үгийг тодорхойлж чадах уу?'],
@@ -65,7 +65,7 @@ export const ACADEMIC_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj
   ['Шинжилгээ & Аргумент', 'interpret', 'тайлбарлах, орчуулах', '/ɪnˈtɜː.prɪt/', 'v.', 'How do you interpret this poem?', 'Чи энэ шүлгийг хэрхэн тайлбарлах вэ?'],
   // Сурлага & Бичвэр
   ['Сурлага & Бичвэр', 'reference', 'лавлагаа, эх сурвалж', '/ˈref.ər.əns/', 'n.', 'Add a reference at the end.', 'Төгсгөлд нь лавлагаа нэм.'],
-  ['Сурлага & Бичвэр', 'abstract', 'хураангуй (өгүүллийн)', '/ˈæb.strækt/', 'n.', 'Read the abstract first.', 'Эхлээд хураангуйг унш.'],
+  ['Сурлага & Бичвэр', 'abstract', 'хураангуй (өгүүллийн); хийсвэр', '/ˈæb.strækt/', 'n.', 'Read the abstract first.', 'Эхлээд хураангуйг унш.'],
   ['Сурлага & Бичвэр', 'graduate', 'төгсөх', '/ˈɡrædʒ.u.eɪt/', 'v.', 'She will graduate next year.', 'Тэр ирэх жил төгсөнө.'],
   ['Сурлага & Бичвэр', 'degree', 'эрдмийн зэрэг, градус', '/dɪˈɡriː/', 'n.', 'He has a degree in law.', 'Тэр хуулийн эрдмийн зэрэгтэй.'],
   // Ойлголт & Үйл явц
@@ -87,7 +87,7 @@ export const ACADEMIC_WORDS: [string, string, string, string, 'n.' | 'v.' | 'adj
   ['Ойлголт & Үйл явц', 'illustrate', 'жишээгээр харуулах, дүрслэх', '/ˈɪl.ə.streɪt/', 'v.', 'These pictures illustrate the idea.', 'Эдгээр зураг санааг дүрсэлж байна.'],
   ['Ойлголт & Үйл явц', 'impact', 'нөлөө', '/ˈɪm.pækt/', 'n.', 'Phones have a big impact on kids.', 'Утас хүүхдүүдэд их нөлөө үзүүлдэг.'],
   ['Ойлголт & Үйл явц', 'trend', 'чиг хандлага', '/trend/', 'n.', 'This is a new fashion trend.', 'Энэ бол шинэ загварын чиг хандлага.'],
-  ['Ойлголт & Үйл явц', 'ratio', 'харьцаа', '/ˈreɪ.ʃi.əʊ/', 'n.', 'The ratio of boys to girls is 1 to 2.', 'Хөвгүүд охидын харьцаа 1:2.'],
+  ['Ойлголт & Үйл явц', 'ratio', 'харьцаа', '/ˈreɪ.ʃi.əʊ/', 'n.', 'The ratio of boys to girls is 1 to 2.', 'Хөвгүүд, охидын харьцаа 1:2 байна.'],
   ['Ойлголт & Үйл явц', 'proportion', 'хувь хэмжээ, харьцаа', '/prəˈpɔː.ʃən/', 'n.', 'A large proportion of students passed.', 'Сурагчдын ихэнх хувь нь тэнцсэн.'],
   ['Ойлголт & Үйл явц', 'sample', 'дээж, түүвэр', '/ˈsɑːm.pəl/', 'n.', 'Take a sample of water.', 'Уснаас дээж ав.'],
   ['Ойлголт & Үйл явц', 'survey', 'санал асуулга, судалгаа', '/ˈsɜː.veɪ/', 'n.', 'We did a survey of 100 students.', 'Бид 100 сурагчаас санал асуулга авсан.'],
