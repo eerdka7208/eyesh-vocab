@@ -1,9 +1,15 @@
 {
- "time": "2026-12-22T13:58:08.788874+00:00",
- "model": "gpt-image-1-mini",
+ "time": "2026-12-22T14:49:33.314555+00:00",
+ "model": "dall-e-3",
  "generated_now": 0,
  "images_total": 600,
- "failed": [],
+ "failed": [
+  "avoid",
+  "admit",
+  "argue",
+  "blame",
+  "complain"
+ ],
  "fatal_error": null,
  "available_image_models": [],
  "models_tried": [
@@ -11,5 +17,11 @@
   "gpt-image-1",
   "dall-e-3"
  ],
- "errors": {}
+ "errors": {
+  "avoid": "Error code: 400 - Unknown parameter: 'response_format'.",
+  "admit": "Error code: 400 - Unknown parameter: 'response_format'.",
+  "argue": "Error code: 400 - Unknown parameter: 'response_format'.",
+  "blame": "Error code: 400 - Unknown parameter: 'response_format'.",
+  "complain": "Error code: 400 - Unknown parameter: 'response_format'."
+ }
 }
