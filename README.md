@@ -61,7 +61,7 @@ python3 scripts/preview.py    # картын хуудсыг шинэчилнэ
 **Хялбар арга — GitHub дээр товч дарж (компьютер шаардлагагүй):**
 1. Repo → **Settings → Secrets and variables → Actions → New repository secret**
    Name: `OPENAI_API_KEY` (https://platform.openai.com/api-keys) эсвэл `GEMINI_API_KEY` (https://aistudio.google.com/apikey)
-   OpenAI: gpt-image-1-mini, дунд чанар ≈ $0.011 / зураг (баталгаажуулалт шаардвал автоматаар dall-e-3).
+   OpenAI: gpt-image-2, `low` чанар. Зарцуулсан токен `images/_report.json`-д бичигдэнэ.
 2. Repo → **Actions → «Шог зураг үүсгэх (OpenAI / Gemini)» → Run workflow**
    Эхлээд `limit`-д `5` гэж бичиж туршина, дараа нь `0` (бүгдийг).
 3. Дуусахад зургууд `images/` хавтсанд автоматаар commit хийгдэнэ. App тэднийг GitHub-аас шууд татна.
