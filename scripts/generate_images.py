@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 data/words.json доторх prompt бүрээр шог зураг үүсгэж images/ хавтсанд WebP болгон хадгална.
-OPENAI_API_KEY байвал OpenAI (gpt-image-1-mini → gpt-image-1 → dall-e-3), үгүй бол GEMINI_API_KEY-ээр Gemini ашиглана.
+OPENAI_API_KEY байвал OpenAI (gpt-image-2), үгүй бол GEMINI_API_KEY-ээр Gemini ашиглана.
 
 Суулгах:
     pip install -r requirements.txt
@@ -32,6 +32,8 @@ MODELS = [m for m in os.environ.get('GEMINI_IMAGE_MODEL', '').split(',') if m] o
 ]
 REPORT = os.path.join(ROOT, 'images', '_report.json')
 AVAILABLE_IMAGE_MODELS = []
+USAGE = {'input_tokens': 0, 'output_tokens': 0}
+MODEL_ERRORS = {}
 SIZE = 512          # гаралтын хэмжээ (px)
 QUALITY = 82        # WebP чанар
 PAUSE = 4.0         # хүсэлт хоорондын завсар (сек), хязгаарт хүрэхгүйн тулд
@@ -44,39 +46,44 @@ def write_report(done, failed, errors, model, fatal=None):
     json.dump({'time': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'model': model, 'generated_now': done,
                'images_total': total, 'failed': failed, 'fatal_error': fatal,
                'available_image_models': AVAILABLE_IMAGE_MODELS, 'models_tried': MODELS,
+               'usage': USAGE, 'model_errors': MODEL_ERRORS,
                'errors': {k: v for k, v in list(errors.items())[:20]}},
               open(REPORT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 
 OPENAI_MODELS = [m for m in os.environ.get('OPENAI_IMAGE_MODEL', '').split(',') if m] or [
-    'gpt-image-1-mini',
-    'gpt-image-1',
-    'dall-e-3',
+    'gpt-image-2',
 ]
-OPENAI_QUALITY = os.environ.get('OPENAI_IMAGE_QUALITY', 'medium')  # low / medium / high
+OPENAI_QUALITY = os.environ.get('OPENAI_IMAGE_QUALITY', 'low')  # low / medium / high
 
 
 def openai_generate(client, model, prompt):
     """Нэг зураг үүсгээд PNG/WebP байт буцаана."""
     import base64
-    if model.startswith('dall-e'):
-        r = client.images.generate(model=model, prompt=prompt[:3900], size='1024x1024', n=1,
-                                   quality='standard', response_format='b64_json')
-    else:
-        r = client.images.generate(model=model, prompt=prompt, size='1024x1024', n=1, quality=OPENAI_QUALITY)
+    r = client.images.generate(model=model, prompt=prompt, size='1024x1024', n=1, quality=OPENAI_QUALITY)
+    u = getattr(r, 'usage', None)
+    if u:
+        USAGE['input_tokens'] += getattr(u, 'input_tokens', 0) or 0
+        USAGE['output_tokens'] += getattr(u, 'output_tokens', 0) or 0
     return base64.b64decode(r.data[0].b64_json)
 
 
 def run_openai(todo, key):
     from openai import OpenAI
     from PIL import Image
-    global MODELS
+    global MODELS, AVAILABLE_IMAGE_MODELS
     MODELS = list(OPENAI_MODELS)
     key = key.strip()
     if not key.startswith('sk-'):
         write_report(0, [], {}, MODELS[0], fatal=f'OPENAI_API_KEY буруу: "sk-"-ээр эхлэх ёстой (одоо "{key[:12]}..." гэж эхэлж байна)')
         print('OPENAI_API_KEY буруу байна (sk- -ээр эхлэх ёстой).'); sys.exit(1)
-    client = OpenAI(api_key=key)
+    client = OpenAI(api_key=key, timeout=180, max_retries=1)
+    # Модель солигдвол өөрөө шинийг нь олно (тайланд бичнэ)
+    try:
+        AVAILABLE_IMAGE_MODELS = sorted((m.id for m in client.models.list() if m.id.startswith('gpt-image')), reverse=True)
+        MODELS += [m for m in AVAILABLE_IMAGE_MODELS if m not in MODELS]
+    except Exception as e:  # noqa: BLE001
+        AVAILABLE_IMAGE_MODELS = [f'list error: {e}'[:200]]
     idx = 0
     done, failed, errors = 0, [], {}
     print(f'OpenAI model: {MODELS[idx]} | үүсгэх зураг: {len(todo)}')
@@ -102,6 +109,7 @@ def run_openai(todo, key):
                 msg = str(e)
                 low = msg.lower()
                 errors[w['word']] = msg[:300]
+                MODEL_ERRORS.setdefault(MODELS[idx], msg[:300])
                 # model олдсонгүй / баталгаажуулалт шаардсан / эрх алга → дараагийн model
                 if (('model' in low and ('not found' in low or 'does not exist' in low or 'verified' in low
                                          or 'verify' in low or 'access' in low)) or '403' in msg) and idx + 1 < len(MODELS):
