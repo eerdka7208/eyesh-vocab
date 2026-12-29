@@ -1,7 +1,7 @@
 {
- "time": "2026-12-29T10:38:12.835428+00:00",
+ "time": "2026-12-29T10:39:02.696362+00:00",
  "model": "gpt-image-2",
- "generated_now": 6,
+ "generated_now": 0,
  "images_total": 700,
  "failed": [],
  "fatal_error": null,
@@ -26,8 +26,8 @@
   "gpt-image-2-2026-04-21"
  ],
  "usage": {
-  "input_tokens": 567,
-  "output_tokens": 1176
+  "input_tokens": 0,
+  "output_tokens": 0
  },
  "model_errors": {},
  "errors": {}
